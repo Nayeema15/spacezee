@@ -8,6 +8,8 @@ class rainwater{
             if(height[l]<[r]){
 
                 ml=height[l];
+
+                // this is just a comment
             }
             else{
                 water += ml-height[l];}
